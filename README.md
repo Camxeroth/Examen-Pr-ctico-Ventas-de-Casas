@@ -3,36 +3,40 @@
 ## Tareas Resueltas
 
 ### Tarea 1 — Valores faltantes en `city`
-Identifica cuántos valores de la columna `city` son inválidos o están ausentes (no pertenecen a las 4 ciudades válidas: *Silvertown, Riverford, Teasdale, Poppleton*).  
-**Salida:** variable `missing_city`.
+Identifica cuántos valores de la columna `city` son inválidos o están ausentes (no pertenecen a las 4 ciudades válidas: *Silvertown, Riverford, Teasdale, Poppleton*). 
+
+* **Salida:** variable `missing_city`
 
 ### Tarea 2 — Limpieza de datos
 Genera un DataFrame limpio (`clean_data`) aplicando las siguientes reglas:
 
 | Columna | Tratamiento |
-|---|---|
-| `city` | Valores inválidos/faltantes → `"Unknown"` |
-| `sale_price` | Eliminar filas con valores nulos |
-| `sale_date` | Imputar `2023-01-01` si falta |
-| `months_listed` | Imputar con la media (1 decimal) |
-| `bedrooms` | Imputar con la media redondeada al entero más cercano |
-| `house_type` | Estandarizar a `Terraced / Semi-detached / Detached`; imputar con la moda |
-| `area` | Eliminar texto `sq.m.`; imputar con la media (1 decimal) |
+| :--- | :--- |
+| **`city`** | Valores inválidos/faltantes \(\rightarrow\) `"Unknown"` |
+| **`sale_price`** | Eliminar filas con valores nulos |
+| **`sale_date`** | Imputar `2023-01-01` si falta |
+| **`months_listed`** | Imputar con la media (1 decimal) |
+| **`bedrooms`** | Imputar con la media redondeada al entero más cercano |
+| **`house_type`** | Estandarizar a `Terraced / Semi-detached / Detached`; imputar con la moda |
+| **`area`** | Eliminar texto `sq.m.`; imputar con la media (1 decimal) |
 
 ### Tarea 3 — Análisis por número de habitaciones
 Tabla agregada (`price_by_rooms`) con el precio promedio y la varianza del precio de venta agrupados por número de dormitorios, redondeados a 1 decimal.
 
 ### Tarea 4 — Modelo Base: Regresión Lineal
-Entrenamiento con `train.csv` y predicción sobre `validation.csv`.  
-**Salida:** DataFrame `base_result` con columnas `house_id` y `price`.
+Entrenamiento con `train.csv` y predicción sobre `validation.csv`. 
+
+* **Salida:** DataFrame `base_result` con columnas `house_id` y `price`
 
 ### Tarea 5 — Modelo de Comparación: Gradient Boosting
-Entrenamiento con `GradientBoostingRegressor` (150 estimadores, lr=0.1, max_depth=4).  
-**Salida:** DataFrame `compare_result` con columnas `house_id` y `price`.
+Entrenamiento con `GradientBoostingRegressor` (150 estimadores, lr=0.1, max_depth=4). 
 
->  Al menos uno de los modelos debe obtener un **RMSE < 30,000** para aprobar el examen.
+* **Salida:** DataFrame `compare_result` con columnas `house_id` y `price`
+
+>  **Requisito de aprobación:** Al menos uno de los modelos debe obtener un **RMSE < 30,000** para aprobar el examen.
 
 ---
+
 
 ## Tecnologías Utilizadas
 
